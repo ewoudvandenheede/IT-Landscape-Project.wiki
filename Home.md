@@ -1,7 +1,5 @@
 Ewoud Van den Heede | 2025-2026
 
-ezaezaeazeaz
-
 # Docker Wiki
  
 ## Inhoudsopgave
