@@ -1,17 +1,15 @@
-# Hoofdstuk 6 - Databanken
-
-## 1 - Inleiding tot MongoDB
+# Inleiding tot MongoDB
 
 MongoDB is een NoSQL-database die data opslaat als json documenten.
 
-### Voordelen van een NoSQL-database
+## Voordelen van een NoSQL-database
 
 - Hebben geen vaste schema's
 - Zijn gemakkelijk schaalbaar
 - Werken gedistributeerd
 - Focussen op specifieke use cases
 
-## 2 - MongoDB installeren
+# MongoDB installeren
 
 Bron: [YouTube tutorial](https://www.youtube.com/watch?v=7PF-GtZ4C94)
 
@@ -56,7 +54,7 @@ Bijvoorbeeld:
 **Je hebt MongoDB geïnstalleerd en kan documenten toevoegen!**
 
 
-## 3 - Volume aanmaken voor persistente data
+# Volume aanmaken voor persistente data
 
 Ga naar Docker Desktop en klik terug op run bij image mongo en dan op optionele settings.
 Zoek dan een folder waarin je je data wilt opslaan. En doe /data/db klik dan op run. Nu wordt je data permanent opgeslaan locaal in deze map.
