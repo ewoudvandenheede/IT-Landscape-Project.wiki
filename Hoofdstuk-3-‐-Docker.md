@@ -30,7 +30,7 @@ Als alles correct is gegaan zieje dit.
 docker -d
 ```
 
-**Get help with Docker** (can also use `--help` on all subcommands)**
+**Get help with Docker** (can also use `--help` on all subcommands)
 ​```bash
 docker --help
 ​```
