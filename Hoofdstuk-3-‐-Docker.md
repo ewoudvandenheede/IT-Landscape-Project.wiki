@@ -31,28 +31,26 @@ docker -d
 ```
 
 **Get help with Docker** (can also use `--help` on all subcommands)
-​```bash
+```bash
 docker --help
-​```
+```
 
 **Display system-wide information**
-​```bash
+```bash
 docker info
-​```
-
----
+```
 
 ## Images
 
 **Build an image from a Dockerfile**
-​```bash
+```bash
 docker build -t <image_name> .
-​```
+```
 
 **Build an image from a Dockerfile without cache**
-​```bash
+```bash
 docker build -t <image_name> . --no-cache
-​```
+```
 
 **List local images**
 ​```bash
