@@ -48,6 +48,38 @@ Als alles correct is gegaan zieje dit.
 
 ## Basiscommando’s 
 
+Open command prompt op je computer. Hierin zullen we je wat basiscommando's aanleren.
+
+
+CONTAINERS
+
+docker ps: toont alle containers die aan het runnen zijn.
+
+docker ps -a: toont alle containers ookal runnen ze niet.
+
+...
+
+docker --help
+
+docker info
+
+
+
+
+
+## Docker Compose
+
+Wat is Docker Compose?
+Docker Compose is een tool waarmee je eenvoudig multi-container Docker-applicaties kunt definiëren en beheren met behulp van een YAML-configuratiebestand. Met Docker Compose kun je de verschillende services, netwerkinstellingen, volumes en andere configuratie-opties van je applicatie specificeren, waardoor het gemakkelijker wordt om complexe applicatiestacks te bouwen en te implementeren.
+ - geciteerd van toledo
+
+
+Voorbeeld van een docker compose bestand
+
+
+<img width="1902" height="1130" alt="image" src="https://github.com/user-attachments/assets/1634a49b-7d15-4488-bd2e-f5a9d7f47445" />
+
+
 
 
 
