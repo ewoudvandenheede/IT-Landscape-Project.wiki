@@ -67,8 +67,6 @@ docker rmi <image_name>
 docker image prune
 ​```
 
----
-
 ## Containers
 
 **Create and run a container from an image, with a custom name**
