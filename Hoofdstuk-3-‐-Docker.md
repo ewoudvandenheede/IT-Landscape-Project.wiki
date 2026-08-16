@@ -40,6 +40,8 @@ docker --help
 docker info
 ```
 
+---
+
 ## Images
 
 **Build an image from a Dockerfile**
@@ -66,6 +68,8 @@ docker rmi <image_name>
 ```bash
 docker image prune
 ```
+
+---
 
 ## Containers
 
