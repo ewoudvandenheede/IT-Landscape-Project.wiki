@@ -2,8 +2,9 @@
 
 Docker is een open-source platform dat is ontworpen om het bouwen, delen en uitvoeren van containers te vereenvoudigen. Het laat toe om applicaties en hun dependencies te isoleren in lichtgewicht, zelfstandige omgevingen, bekend als Docker-containers. Deze containers kunnen vervolgens worden uitgevoerd op vrijwel elk systeem met Docker geïnstalleerd, ongeacht de onderliggende infrastructuur.
 
-(historische context en huidige toepassing docker)
-...
+Vandaag is Docker een standaardtool binnen softwareontwikkeling en DevOps. Het wordt gebruikt om applicaties consistent te laten draaien op elke omgeving, van laptop tot productieserver, en vormt de basis voor orchestratietools zoals Kubernetes.
+
+Docker-containers worden gemaakt met behulp van een Dockerfile. Een Dockerfile bevat de informatie om een image te bouwen. Wanneer een image wordt opgestart, wordt dat een container genoemd.
 
 # Installatie-instructies Docker
 
