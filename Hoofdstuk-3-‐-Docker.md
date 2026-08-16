@@ -23,6 +23,114 @@ Als alles correct is gegaan zieje dit.
 
 # Basiscommando’s
 
+## General Commands
+
+**Start the Docker daemon**
+​```bash
+docker -d
+​```
+
+**Get help with Docker** (can also use `--help` on all subcommands)
+​```bash
+docker --help
+​```
+
+**Display system-wide information**
+​```bash
+docker info
+​```
+
+---
+
+## Images
+
+**Build an image from a Dockerfile**
+​```bash
+docker build -t <image_name> .
+​```
+
+**Build an image from a Dockerfile without cache**
+​```bash
+docker build -t <image_name> . --no-cache
+​```
+
+**List local images**
+​```bash
+docker images
+​```
+
+**Delete an image**
+​```bash
+docker rmi <image_name>
+​```
+
+**Remove all unused images**
+​```bash
+docker image prune
+​```
+
+---
+
+## Containers
+
+**Create and run a container from an image, with a custom name**
+​```bash
+docker run --name <container_name> <image_name>
+​```
+
+**Run a container and publish a container's port(s) to the host**
+​```bash
+docker run -p <host_port>:<container_port> <image_name>
+​```
+
+**Run a container in the background**
+​```bash
+docker run -d <image_name>
+​```
+
+**Start or stop an existing container**
+​```bash
+docker start|stop <container_name> (or <container_id>)
+​```
+
+**Remove a stopped container**
+​```bash
+docker rm <container_name>
+​```
+
+**Open a shell inside a running container**
+​```bash
+docker exec -it <container_name> sh
+​```
+
+**Fetch and follow the logs of a container**
+​```bash
+docker logs -f <container_name>
+​```
+
+**Inspect a running container**
+​```bash
+docker inspect <container_name> (or <container_id>)
+​```
+
+**List currently running containers**
+​```bash
+docker ps
+​```
+
+**List all containers (running and stopped)**
+​```bash
+docker ps --all
+​```
+
+**View resource usage stats**
+​```bash
+docker container stats
+​```
+
+
+bron: https://www.docker.com/resources/cli-cheat-sheet/
+
 # Dockerfile
 
 Een Dockerfile is een tekstbestand waarin de instructies staan voor het bouwen van een Docker-image. Het bevat alle stappen die nodig zijn om de omgeving te configureren, de applicatie te bouwen en de afbeelding te maken die nodig is om de applicatie uit te voeren in een container.
