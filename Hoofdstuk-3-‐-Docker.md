@@ -73,7 +73,7 @@ services:
       - db-data:/etc/data
     networks:
       - back-tier
-
+#Services store the persistent data into the volumes
 volumes:
   db-data:
     driver: flocker
