@@ -77,7 +77,10 @@ Docker Compose is een tool waarmee je eenvoudig multi-container Docker-applicati
 Voorbeeld van een docker compose bestand
 
 
-<img width="1902" height="1130" alt="image" src="https://github.com/user-attachments/assets/1634a49b-7d15-4488-bd2e-f5a9d7f47445" />
+<img width="791" height="291" alt="image" src="https://github.com/user-attachments/assets/59d1a289-e3a9-4a2e-9038-2def5e62f713" />
+
+
+# Hoofdstuk 2 - Collaboratie Tools
 
 
 
