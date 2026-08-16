@@ -26,6 +26,9 @@ Als alles correct is gegaan zieje dit.
 
 Een Dockerfile is een tekstbestand waarin de instructies staan voor het bouwen van een Docker-image. Het bevat alle stappen die nodig zijn om de omgeving te configureren, de applicatie te bouwen en de afbeelding te maken die nodig is om de applicatie uit te voeren in een container.
 
+## Voorbeeld
+
+```dockerfile
 # Gebruik Node.js 22 op basis van Alpine Linux
 FROM node:22-alpine
 
@@ -40,6 +43,7 @@ RUN yarn install --production
 
 # Commando dat wordt uitgevoerd wanneer de container wordt gestart
 CMD ["node", "./src/index.js"]
+```
 
 # Docker Compose
 
