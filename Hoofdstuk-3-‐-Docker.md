@@ -110,19 +110,19 @@ docker inspect <container_name> (or <container_id>)
 ​```
 
 **List currently running containers**
-​```bash
+```bash
 docker ps
-​```
+```
 
 **List all containers (running and stopped)**
-​```bash
+```bash
 docker ps --all
-​```
+```
 
 **View resource usage stats**
-​```bash
+```bash
 docker container stats
-​```
+```
 
 
 bron: https://www.docker.com/resources/cli-cheat-sheet/
