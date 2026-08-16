@@ -30,16 +30,16 @@ Een Dockerfile is een tekstbestand waarin de instructies staan voor het bouwen v
 ## Voorbeeld
 
 ```dockerfile
-# Gebruik Node.js 22 op basis van Alpine Linux
+# Gebruik een officiële Node.js-runtime als base image
 FROM node:22-alpine
 
-# Stel de werkdirectory in voor de applicatie
+# Configureer de werkmap binnen de container
 WORKDIR /app
 
-# Kopieer de bestanden van het project naar de container
+# Kopieer de bestanden van het project naar de werkmap
 COPY . .
 
-# Installeer de dependencies die nodig zijn voor productie
+# Installeer Node.js dependencies
 RUN yarn install --production
 
 # Commando dat wordt uitgevoerd wanneer de container wordt gestart
