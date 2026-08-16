@@ -139,7 +139,7 @@ volumes:
 Je kan deze vinden op de wordpress pagina: https://hub.docker.com/_/wordpress
 
 
-<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/334d78b8-4055-4559-94e7-c556818f20d5" />
+<img width="973" height="1091" alt="image" src="https://github.com/user-attachments/assets/445455de-864c-453f-9ddd-32ffca88dd7e" />
 
 
 
