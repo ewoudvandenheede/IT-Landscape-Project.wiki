@@ -52,6 +52,9 @@ Docker Compose is een tool waarmee je eenvoudig multi-container Docker-applicati
 ## Voorbeeld
 
 ```yaml
+
+#Services communiceren met elkaar via networks
+
 services:
   frontend:
     image: example/webapp
