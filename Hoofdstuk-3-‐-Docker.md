@@ -53,36 +53,36 @@ docker build -t <image_name> . --no-cache
 ```
 
 **List local images**
-​```bash
+```bash
 docker images
-​```
+```
 
 **Delete an image**
-​```bash
+```bash
 docker rmi <image_name>
 ```
 
 **Remove all unused images**
-​```bash
+```bash
 docker image prune
-​```
+```
 
 ## Containers
 
 **Create and run a container from an image, with a custom name**
-​```bash
+```bash
 docker run --name <container_name> <image_name>
-​```
+```
 
 **Run a container and publish a container's port(s) to the host**
-​```bash
+```bash
 docker run -p <host_port>:<container_port> <image_name>
-​```
+```
 
 **Run a container in the background**
-​```bash
+```bash
 docker run -d <image_name>
-​```
+```
 
 **Start or stop an existing container**
 ​```bash
@@ -90,19 +90,19 @@ docker start|stop <container_name> (or <container_id>)
 ​```
 
 **Remove a stopped container**
-​```bash
+```bash
 docker rm <container_name>
-​```
+```
 
 **Open a shell inside a running container**
 ​```bash
 docker exec -it <container_name> sh
-​```
+```
 
 **Fetch and follow the logs of a container**
 ​```bash
 docker logs -f <container_name>
-​```
+```
 
 **Inspect a running container**
 ​```bash
