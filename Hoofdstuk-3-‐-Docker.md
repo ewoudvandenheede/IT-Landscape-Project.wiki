@@ -53,8 +53,7 @@ Docker Compose is een tool waarmee je eenvoudig multi-container Docker-applicati
 
 ```yaml
 
-#Services communiceren met elkaar via networks
-
+# Services communiceren met elkaar via networks
 services:
   frontend:
     image: example/webapp
@@ -73,23 +72,26 @@ services:
       - db-data:/etc/data
     networks:
       - back-tier
-#Services store the persistent data into the volumes
+
+# Services slaan persistente data op in volumes
 volumes:
   db-data:
     driver: flocker
     driver_opts:
       size: "10GiB"
 
+# Configs bevatten runtime-/platformafhankelijke configuratiedata, gemount als bestand
 configs:
   httpd-config:
     external: true
 
+# Secrets zijn gevoelige configuratiedata, veilig gemount als bestand in de container
 secrets:
   server-certificate:
     external: true
 
+# Networks leggen een IP-route aan tussen containers binnen verbonden services
 networks:
-  # The presence of these objects is sufficient to define them
   front-tier: {}
   back-tier: {}
 ```
