@@ -60,7 +60,7 @@ docker images
 **Delete an image**
 ​```bash
 docker rmi <image_name>
-​```
+```
 
 **Remove all unused images**
 ​```bash
