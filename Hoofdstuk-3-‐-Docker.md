@@ -49,6 +49,8 @@ CMD ["node", "./src/index.js"]
 
 Docker Compose is een tool waarmee je eenvoudig multi-container Docker-applicaties kunt definiëren en beheren met behulp van een YAML-configuratiebestand. Met Docker Compose kun je de verschillende services, netwerkinstellingen, volumes en andere configuratie-opties van je applicatie specificeren, waardoor het gemakkelijker wordt om complexe applicatiestacks te bouwen en te implementeren.
 
+## Voorbeeld
+
 ```yaml
 services:
   frontend:
@@ -88,4 +90,6 @@ networks:
   front-tier: {}
   back-tier: {}
 ```
+
+Bron: https://docs.docker.com/compose/intro/compose-application-model/
 
