@@ -80,7 +80,68 @@ Voorbeeld van een docker compose bestand
 <img width="791" height="291" alt="image" src="https://github.com/user-attachments/assets/59d1a289-e3a9-4a2e-9038-2def5e62f713" />
 
 
-# Hoofdstuk 2 - Collaboratie Tools
+# Hoofdstuk 4 - CMS
+
+
+()
+Inleiding tot jouw gekozen CMS:
+Korte uitleg over welk CMS je gekozen hebt, en waarom.
+Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
+
+Opstart-instructies (met eigen screenshots):
+Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
+Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
+ Jouw cv pagina:
+Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
+Voeg screenshots toe waarbij je de stappen aantoont.
+
+
+## Inleiding tot jouw gekozen CMS:
+Ik heb wordpress gekozen omdat het de meeste downloads had.
+
+
+
+Stap 1: Maak een  map aan en ga in de map.
+<img width="609" height="278" alt="image" src="https://github.com/user-attachments/assets/5b853972-4ae3-40b4-b135-ad4847624c2c" />
+
+Stap 2: Docker Compose bestand aanmaken in de net aangemaakt map.
+de tekst dat erin moet: services:
+
+  wordpress:
+    image: wordpress
+    restart: always
+    ports:
+      - 8080:80
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: exampleuser
+      WORDPRESS_DB_PASSWORD: examplepass
+      WORDPRESS_DB_NAME: exampledb
+    volumes:
+      - wordpress:/var/www/html
+
+  db:
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: exampledb
+      MYSQL_USER: exampleuser
+      MYSQL_PASSWORD: examplepass
+      MYSQL_RANDOM_ROOT_PASSWORD: '1'
+    volumes:
+      - db:/var/lib/mysql
+
+volumes:
+  wordpress:
+  db:
+
+
+Je kan deze vinden op de wordpress pagina: https://hub.docker.com/_/wordpress
+
+
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/334d78b8-4055-4559-94e7-c556818f20d5" />
+
+
 
 
 
