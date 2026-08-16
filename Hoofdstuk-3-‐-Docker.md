@@ -1,6 +1,4 @@
-# Hoofdstuk 3 - Docker
-
-## Inleiding tot Docker
+# Inleiding tot Docker
 
 Docker is een open-source platform dat is ontworpen om het bouwen, delen en uitvoeren van containers te vereenvoudigen. Het laat toe om applicaties en hun dependencies te isoleren in lichtgewicht, zelfstandige omgevingen, bekend als Docker-containers. Deze containers kunnen vervolgens worden uitgevoerd op vrijwel elk systeem met Docker geïnstalleerd, ongeacht de onderliggende infrastructuur.
  -geciteerd vanuit tekst van toledo
@@ -8,7 +6,7 @@ Docker is een open-source platform dat is ontworpen om het bouwen, delen en uitv
 (historische context en huidige toepassing docker)
 ...
 
-## Installatie-instructies Docker
+# Installatie-instructies Docker
 
 Stap 1: 
 Installeer Docker Dekstop: https://www.docker.com/products/docker-desktop/
@@ -23,9 +21,9 @@ Als alles correct is gegaan zieje dit.
 
 
 
-## Basiscommando’s
+# Basiscommando’s
 
-## Dockerfile
+# Dockerfile
 
-## Docker Compose
+# Docker Compose
 
