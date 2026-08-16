@@ -143,6 +143,16 @@ Je kan deze vinden op de wordpress pagina: https://hub.docker.com/_/wordpress
 
 
 
+Stap 3: Wordpress opstarten 
+
+<img width="1482" height="762" alt="image" src="https://github.com/user-attachments/assets/d35cef72-f86a-4d60-82dd-78d28db96c0f" />
+
+
+Stap 4: Wordpress openen
+
+
+
+
 
 
 
