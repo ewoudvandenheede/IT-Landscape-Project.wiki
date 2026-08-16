@@ -35,6 +35,8 @@ Installatie-instructies:
 
 Stap 1: 
 Installeer Docker Dekstop: https://www.docker.com/products/docker-desktop/
+<img width="1920" height="1089" alt="image" src="https://github.com/user-attachments/assets/fbe7699f-9d30-44fd-9019-5d7df5d624f5" />
+
 
 Stap 2:
 Open de geinstalleerde Docker Desktop Installer
