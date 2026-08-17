@@ -122,6 +122,17 @@ Stap 3: Commit en synch de nieuwe changes
 <img width="425" height="607" alt="image" src="https://github.com/user-attachments/assets/4fe91376-c758-4a00-8f1f-9c3b6ad62d33" />
 
 
+Stap 4: Ga naar je github.com project en klik op actions. Normaal zieje nu daar iets. Wacht tot er een groen vinkje verschijnt.
+<img width="1920" height="1030" alt="image" src="https://github.com/user-attachments/assets/075b0f31-2a62-45c4-a498-ce9b87e76429" />
+
+
+Stap 5: Ga terug naar 'Code' screen en normaal zouje nu dat er een package staat.
+
+<img width="1920" height="1033" alt="image" src="https://github.com/user-attachments/assets/9e4d6c2f-c3ae-4798-a242-b0d3bf4fcc2b" />
+
+
+
+
 
 
 
