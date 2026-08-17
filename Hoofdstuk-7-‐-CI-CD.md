@@ -1,4 +1,4 @@
-...
+# Dockerfile en image aanmaken
 
 Stap 1: ga naar de locatie van je app in cmd. Plaats dit en je cmd en open de file.
 
@@ -26,4 +26,6 @@ Stap 4: Doe dan dit.
 ```bash
 docker build -t getting-started .
 ```
+
+# Verbinden met github
 
