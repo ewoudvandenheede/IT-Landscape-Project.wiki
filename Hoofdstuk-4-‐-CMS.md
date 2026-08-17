@@ -63,6 +63,10 @@ Stap 5: Nu moet je gewoon wachten totdat het geinstalleerd is. Als het klaar is 
 
 
 
+Als je vast zit kijk dan deze video: https://www.youtube.com/watch?v=ABYElu6ZDTM
+
+
+
 
 
 
