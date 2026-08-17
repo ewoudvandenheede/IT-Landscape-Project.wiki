@@ -27,4 +27,9 @@ Op dit scherm kun je de verlofaanvragen van alle gebruikers zien. En als je behe
 
 # Evaluaties
 
+Op deze pagina kan je evaluaties van je werknemers doen en vergaderingen plannen om deze te bespreken met de werknemer.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/19b58786-8d9c-4283-80ab-64d4f2bbd2ea" />
+
+
 # Wagenpark
