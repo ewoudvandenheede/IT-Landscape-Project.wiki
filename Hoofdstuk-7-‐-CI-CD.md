@@ -5,10 +5,11 @@ Stap 1: ga naar je project waar package.json staat en voeg notepad file met naam
 
 Stap 2: voeg dan deze tekst toe in de Dockerfile
 
-bash
+```bash
 FROM node:24-alpine
 WORKDIR /app
 COPY . .
 RUN npm install --omit=dev
 CMD ["node", "src/index.js"]
 EXPOSE 3000
+```
