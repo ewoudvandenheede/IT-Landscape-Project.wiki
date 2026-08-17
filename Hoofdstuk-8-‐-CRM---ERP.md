@@ -25,6 +25,11 @@ Op dit scherm kun je de verlofaanvragen van alle gebruikers zien. En als je behe
 
 # Planning
 
+Bij planning heb je een duidelijk overzicht van wanneer en wat je werknemers hun planning is.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2857660c-577f-4c6d-95f5-0f8433a6a7ee" />
+
+
 # Evaluaties
 
 Op deze pagina kan je evaluaties van je werknemers doen en vergaderingen plannen om deze te bespreken met de werknemer.
