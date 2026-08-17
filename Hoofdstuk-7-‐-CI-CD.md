@@ -34,4 +34,9 @@ Stap 1: Open je github repository in visual studio code ">git: clone"
 
 Stap 2: Verplaats je files hierin
 
+<img width="445" height="531" alt="image" src="https://github.com/user-attachments/assets/8f458bab-11e0-450a-9fb9-0caf14137578" />
+
+Stap 3: commit to github.
+
+
 
