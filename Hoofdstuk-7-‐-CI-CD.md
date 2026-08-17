@@ -19,6 +19,11 @@ EXPOSE 3000
 
 Stap 3: Sla dit bestand op en ga terug naar cmd en plaats dit erin.
 ```bash
+ren Dockerfile.txt Dockerfile
+```
+Stap 4: Doe dan dit.
+
+```bash
 docker build -t getting-started .
 ```
 
