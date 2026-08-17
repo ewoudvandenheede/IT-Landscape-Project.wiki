@@ -7,6 +7,12 @@ Op deze pagina kan je medewerkers aanmaken. En per werknemer kun je heel wat inf
 
 # Aanwezigheden
 
+Hier kun je zelf aanwezigheden invullen of zien van je werknemers. Ook kun je instellen dat dit gebeurt met een badge. Dit maakt het makkelijk om bijv ook fouten in het systeem te vinden.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c11ad1ff-dec9-4bb6-93f3-1d5bd8fdc135" />
+
+
+
 # Werving & Selectie
 
 Hier kun je jobopenings plaatsen voor een bepaalde positie. Je kan ook naar alle solicities zien. Dus dit maakt weeral heel dat process wat makkelijker.
