@@ -8,19 +8,16 @@ Het wordt onder andere gebruikt door [Airstream](https://www.airstream.com/), [S
 
 # Opstart-instructies
 
-Stap 1: Maak een  map aan.
+Stap 1: Maak een  map aan en ga in de map.
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/5b853972-4ae3-40b4-b135-ad4847624c2c" />
 
-Stap 2: Ga in de map en voeg een notepad bestand doe en geef het deze naam.
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/831119be-9d4f-43f2-8cf6-ea04c65910a4" />
 
-
-Stap 3: Kopieer en plak deze tekst in je compose.yml bestand.
+Stap 2: kopieer en plak dit in je cmd en druk enter.
 
 ```bash
-copy con compose.yml
+notepad compose.yml
 ```
-
+Stap 3: kopieer en plak dit in het compose.yml bestand dat net is geopent
 
 ```bash
 services:
@@ -50,6 +47,8 @@ volumes:
   wordpress:
   db:
 ```
+
+Stap 4: Sluit en heropen cmd en ga terug naar de map
 
 
 
