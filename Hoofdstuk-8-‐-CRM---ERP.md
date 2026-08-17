@@ -27,8 +27,6 @@ Op dit scherm kun je de verlofaanvragen van alle gebruikers zien. En als je behe
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/adf1c3cb-030d-40fe-bc74-6f22d7bd6bcb" />
 
 
-# Onkosten
-
 # Planning
 
 Bij planning heb je een duidelijk overzicht van wanneer en wat je werknemers hun planning is.
