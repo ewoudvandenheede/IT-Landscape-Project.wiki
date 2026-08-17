@@ -15,6 +15,8 @@ Stap 2: Ga in de map en voeg een notepad bestand doe en geef het deze naam.
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/831119be-9d4f-43f2-8cf6-ea04c65910a4" />
 
 
+Stap 3: Kopieer en plak deze tekst in je compose.yml bestand.
+
 ```bash
 services:
   db:
