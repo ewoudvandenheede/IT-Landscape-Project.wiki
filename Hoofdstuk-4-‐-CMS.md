@@ -21,6 +21,7 @@ Stap 3: kopieer en plak dit in het compose.yml bestand dat net is geopent
 
 ```bash
 services:
+services:
   db:
     image: mysql
     environment:
@@ -29,19 +30,19 @@ services:
       MYSQL_PASSWORD: db_user_pass
       MYSQL_ROOT_PASSWORD: securepassword
     volumes:
-db:/var/lib/mysql
+      - db:/var/lib/mysql
 
   wordpress:
     image: wordpress
     ports:
-8080:80
+      - "8080:80"
     environment:
       WORDPRESS_DB_HOST: db
       WORDPRESS_DB_NAME: wordpress_db
       WORDPRESS_DB_USER: db_user
       WORDPRESS_DB_PASSWORD: db_user_pass
     volumes:
-wordpress:/var/www/html
+      - wordpress:/var/www/html
 
 volumes:
   wordpress:
