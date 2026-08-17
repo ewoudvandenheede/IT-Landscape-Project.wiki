@@ -1,3 +1,11 @@
+
+# ODOO
+
+Ik heb een odoo account aangemaakt en ik ga een paar verschillende onderdelen van deze website tonen.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/7103df5e-4fee-472f-88b9-2eb00de7c2ad" />
+
+
 # Werknemers
 
 Op deze pagina kan je medewerkers aanmaken. En per werknemer kun je heel wat informatie opslaan. Ook kan je werknemers linken met gebruikers. Wat zorgt dat iedereen zijn eigen werknemers account heeft.
