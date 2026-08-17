@@ -16,3 +16,9 @@ RUN npm install --omit=dev
 CMD ["node", "src/index.js"]
 EXPOSE 3000
 ```
+
+Stap 3: Sla dit bestand op en ga terug naar cmd en plaats dit erin.
+```bash
+docker build -t getting-started .
+```
+
