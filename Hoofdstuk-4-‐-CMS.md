@@ -4,7 +4,7 @@ Ik heb voor WordPress gekozen omdat het veruit het meest gebruikte CMS is. Als z
 
 WordPress gebruikt de Gutenberg block-editor als standaardeditor. De achterliggende programmeertaal is PHP, in combinatie met MySQL als database.
 
-Het wordt onder andere gebruikt door [Airstream](https://www.airstream.com/) en [Sony Music](https://www.sonymusic.com/).
+Het wordt onder andere gebruikt door [Airstream](https://www.airstream.com/), [Sony Music](https://www.sonymusic.com/), [TeamViewer](https://www.teamviewer.com/nl/),
 
 # Opstart-instructies
 
