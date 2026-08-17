@@ -18,7 +18,7 @@ Hier kun je jobopenings plaatsen voor een bepaalde positie. Je kan ook naar alle
 
 Op dit scherm kun je de verlofaanvragen van alle gebruikers zien. En als je beheerder bent dan kan je ze goedkeuren of afwijzen. Dit maakt het process van verlof van de medewerkers zien heel wat makkelijker.
 
-<img width="1920" height="1031" alt="image" src="https://github.com/user-attachments/assets/adf1c3cb-030d-40fe-bc74-6f22d7bd6bcb" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/adf1c3cb-030d-40fe-bc74-6f22d7bd6bcb" />
 
 
 # Onkosten
@@ -36,4 +36,4 @@ Op deze pagina kan je evaluaties van je werknemers doen en vergaderingen plannen
 
 Hier kan je makkelijk beheren welke werknemer welke auto heeft/aanvraagt.
 
-<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/6d54cd7d-6e94-4cc0-b451-dcb965791de9" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/6d54cd7d-6e94-4cc0-b451-dcb965791de9" />
