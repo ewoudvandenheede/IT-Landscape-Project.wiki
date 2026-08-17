@@ -115,6 +115,12 @@ jobs:
 ```
 
 
+Stap 3: Commit deze nieuwe changes
+
+<img width="425" height="607" alt="image" src="https://github.com/user-attachments/assets/4fe91376-c758-4a00-8f1f-9c3b6ad62d33" />
+
+
+
 
 
 
