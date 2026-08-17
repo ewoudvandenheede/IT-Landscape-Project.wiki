@@ -87,3 +87,16 @@ Maak daarna je eigen account aan, waarna je uiteindelijk op de hoofdpagina terec
 Klik vervolgens op "My CV" en je komt op je pagina terecht. Veel plezier met het maken van je website!
 
 ## Nieuwe Cv
+
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/47c8c965-f380-4224-947e-3d9b90df1b62" />
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/627e0275-94bb-4448-8730-cf2bd028d87a" />
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e0be7ff3-b8c6-44ae-9fb3-935e8714f2e2" />
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/0fa2fdb6-f3f1-4928-95dd-e10cd4261aba" />
+
+
+
+
