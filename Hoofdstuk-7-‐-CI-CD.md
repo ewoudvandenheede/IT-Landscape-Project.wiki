@@ -29,3 +29,9 @@ docker build -t getting-started .
 
 # Verbinden met github
 
+Stap 1: Open je github repository in visual studio code ">git: clone"
+<img width="1512" height="1012" alt="image" src="https://github.com/user-attachments/assets/86999b4a-027d-4cbc-86cd-e8019326daa2" />
+
+Stap 2: Verplaats je files hierin
+
+
