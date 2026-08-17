@@ -18,6 +18,11 @@ Stap 2: Ga in de map en voeg een notepad bestand doe en geef het deze naam.
 Stap 3: Kopieer en plak deze tekst in je compose.yml bestand.
 
 ```bash
+copy con compose.yml
+```
+
+
+```bash
 services:
   db:
     image: mysql
