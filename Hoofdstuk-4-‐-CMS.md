@@ -48,7 +48,24 @@ volumes:
   db:
 ```
 
-Stap 4: sla dit bestand op en sluit het. Ga dan terug naar cmd.
+Stap 4: sla dit bestand op en sluit het. Ga dan terug naar cmd. Kopieer en plak dan dit in je cmd.
+
+```bash
+docker compose up
+```
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/5f5b8e2b-8bcb-4b10-9bd2-d9965aff1958" />
+
+
+Stap 5: Nu moet je gewoon wachten totdat het geinstalleerd is. Als het klaar is kan je in je docker desktop de container en de image zien.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/d59f59b0-31a4-4276-966e-93a8fdb759c8" />
+
+
+
+
+
+
 
 
 
