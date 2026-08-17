@@ -1,3 +1,27 @@
+# Continuous Integration en Continuous Delivery
+## Continuous Integration
+
+CI is wanneer verschillende ontwikkelaars hun code regelmatig synchroniseren in een gedeelde repository. Elke wijziging wordt automatisch getest en gebouwd, zodat mogelijke fouten sneller gevonden kunnen worden.
+
+**Voordelen:**
+
+* Vroege detectie van bugs en integratieproblemen
+* Minder "merge conflicts" doordat code vaak wordt samengevoegd
+* Consistente, geautomatiseerde tests bij elke wijziging
+* Kortere feedbackloop voor ontwikkelaars
+
+## Continuous Delivery
+
+CD is wanneer de code, na CI, automatisch wordt klaargezet naar een testomgeving. Het bouwt verder op CI, want niet alleen wordt de code getest, maar deze wordt ook direct inzetbaar gemaakt.
+
+**Voordelen:**
+
+* Hoge betrouwbaarheid
+* Volledige automatisering
+* Snellere releases
+
+
+
 # Dockerfile en image aanmaken
 
 **Stap 1:** Ga naar de locatie van je app in cmd en open het Dockerfile aan:
