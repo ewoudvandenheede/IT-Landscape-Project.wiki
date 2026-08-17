@@ -21,7 +21,6 @@ Stap 3: kopieer en plak dit in het compose.yml bestand dat net is geopent
 
 ```bash
 services:
-services:
   db:
     image: mysql
     environment:
