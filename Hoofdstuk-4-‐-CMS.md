@@ -70,7 +70,28 @@ Als je vast zit kijk dan deze video: https://www.youtube.com/watch?v=ABYElu6ZDTM
 
 
 
-
-
-
 # Jouw cv pagina
+
+## Oude CV
+
+Ik had al een cv. Dus ik zal mijn website baseren op deze.
+
+<img width="707" height="907" alt="image" src="https://github.com/user-attachments/assets/c19a3f8d-2335-4a3c-8c75-827404fcf408" />
+
+##Wordpress
+
+Om naar je website te gaan moet je zorgen dat container aanstaat en dan moet je dit invullen op google.
+
+
+```bash
+http://localhost:8080/wp-admin
+```
+
+Dan moet je eigen account aanmaken en dan kom je uiteindelijk terecht de main page.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2f216c59-add3-4f69-bf42-5683f98eecf7" />
+
+Klik dan gewoon op My Cv en je komt op je pagina terecht. Veel plezier met je website te maken.
+
+
+
