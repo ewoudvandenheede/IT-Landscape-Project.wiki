@@ -33,3 +33,7 @@ Op deze pagina kan je evaluaties van je werknemers doen en vergaderingen plannen
 
 
 # Wagenpark
+
+Hier kan je makkelijk beheren welke werknemer welke auto heeft/aanvraagt.
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/6d54cd7d-6e94-4cc0-b451-dcb965791de9" />
