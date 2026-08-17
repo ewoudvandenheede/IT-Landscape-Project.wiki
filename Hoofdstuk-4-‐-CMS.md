@@ -48,7 +48,7 @@ volumes:
   db:
 ```
 
-Stap 4: Sluit en heropen cmd en ga terug naar de map
+Stap 4: sla dit bestand op en sluit het. Ga dan terug naar cmd.
 
 
 
