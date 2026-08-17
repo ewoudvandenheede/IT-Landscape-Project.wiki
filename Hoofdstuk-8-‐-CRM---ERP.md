@@ -7,6 +7,9 @@
 
 # Werving & Selectie
 
+<img width="1920" height="1030" alt="image" src="https://github.com/user-attachments/assets/769c54ab-cf0d-4b7f-84d9-9cbc944b150f" />
+
+
 # Verlof
 
 # Onkosten
