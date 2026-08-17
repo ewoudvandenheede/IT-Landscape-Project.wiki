@@ -1,5 +1,7 @@
 # Werknemers
 
+Op deze pagina kan je medewerkers aanmaken. En per werknemer kun je heel wat informatie opslaan. Ook kan je werknemers linken met gebruikers. Wat zorgt dat iedereen zijn eigen werknemers account heeft.
+
 <img width="1000"  alt="image" src="https://github.com/user-attachments/assets/018f23a9-70dc-4f0b-9b5c-81e9ce3c90c4" />
 
 
@@ -7,10 +9,17 @@
 
 # Werving & Selectie
 
+Hier kun je jobopenings plaatsen voor een bepaalde positie. Je kan ook naar alle solicities zien. Dus dit maakt weeral heel dat process wat makkelijker.
+
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/769c54ab-cf0d-4b7f-84d9-9cbc944b150f" />
 
 
 # Verlof
+
+Op dit scherm kun je de verlofaanvragen van alle gebruikers zien. En als je beheerder bent dan kan je ze goedkeuren of afwijzen. Dit maakt het process van verlof van de medewerkers zien heel wat makkelijker.
+
+<img width="1920" height="1031" alt="image" src="https://github.com/user-attachments/assets/adf1c3cb-030d-40fe-bc74-6f22d7bd6bcb" />
+
 
 # Onkosten
 
