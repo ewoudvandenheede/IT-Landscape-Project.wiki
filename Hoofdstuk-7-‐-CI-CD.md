@@ -1,14 +1,12 @@
 # Dockerfile en image aanmaken
 
-Stap 1: ga naar de locatie van je app in cmd. Plaats dit en je cmd en open de file.
-
+**Stap 1:** Ga naar de locatie van je app in cmd en open het Dockerfile aan:
 ```bash
 notepad Dockerfile
 ```
 
-Stap 2: voeg dan deze tekst toe in de Dockerfile
-
-```bash
+**Stap 2:** Voeg deze tekst toe aan de Dockerfile:
+```dockerfile
 FROM node:24-alpine
 WORKDIR /app
 COPY . .
@@ -17,43 +15,41 @@ CMD ["node", "src/index.js"]
 EXPOSE 3000
 ```
 
-Stap 3: Sla dit bestand op en ga terug naar cmd en plaats dit erin.
+**Stap 3:** Sla het bestand op, ga terug naar cmd en hernoem het (voor het geval het als `.txt` werd opgeslagen):
 ```bash
 ren Dockerfile.txt Dockerfile
 ```
-Stap 4: Doe dan dit.
 
+**Stap 4:** Bouw de image:
 ```bash
 docker build -t getting-started .
 ```
 
-# Verbinden met github
+---
 
-Stap 1: Open je github repository in visual studio code ">git: clone"
-<img width="1512" height="1012" alt="image" src="https://github.com/user-attachments/assets/86999b4a-027d-4cbc-86cd-e8019326daa2" />
+# Verbinden met GitHub
 
-Stap 2: Verplaats je files hierin
+**Stap 1:** Open je GitHub repository in Visual Studio Code via `> Git: Clone`.
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/86999b4a-027d-4cbc-86cd-e8019326daa2" />
 
-<img width="445" height="531" alt="image" src="https://github.com/user-attachments/assets/8f458bab-11e0-450a-9fb9-0caf14137578" />
+**Stap 2:** Verplaats je bestanden naar deze map.
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8f458bab-11e0-450a-9fb9-0caf14137578" />
 
-Stap 3: commit to github.
+**Stap 3:** Commit en push naar GitHub.
 
-Nu zit je code verbonden met github!
+Je code is nu verbonden met GitHub!
 
+---
 
+# GitHub Actions: automatische CI/CD pipeline
 
-# Gebruik GitHub actions om een CI/CD pipeline te maken die automatisch een docker image op jouw Github Repo zet wanneer een file aangepast wordt
+Doel: bij elke wijziging in de repository automatisch een Docker image bouwen en publiceren naar GitHub Packages.
 
-Stap 1: Maak de map .github aan naast package.json. Maak in de .github map de workflow map aan. En voeg dan uiteindelijk daarin een file met de naam "docker-publish.yml"
+**Stap 1:** Maak de map `.github` aan naast `package.json`. Maak daarin de map `workflows` aan, en voeg daarin een bestand toe met de naam `docker-publish.yml`.
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/f7b73724-84a1-4e5e-9a6d-142f4ab16d40" />
 
-
-<img width="426" height="595" alt="image" src="https://github.com/user-attachments/assets/f7b73724-84a1-4e5e-9a6d-142f4ab16d40" />
-
-
-Stap 2: Plaats deze text in de file.
-
-```bash
-#
+**Stap 2:** Plaats deze inhoud in het bestand:
+```yaml
 name: Create and publish a Docker image
 
 # Configures this workflow to run every time a change is pushed to the branch called `main`.
@@ -76,64 +72,50 @@ jobs:
       packages: write
       attestations: write
       id-token: write
-      #
+
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
-      # Uses the `docker/login-action` action to log in to the Container registry registry using the account and password that will publish the packages. Once published, the packages are scoped to the account defined here.
+        uses: actions/checkout@v4
+
+      # Uses the `docker/login-action` action to log in to the Container registry using the account and password that will publish the packages. Once published, the packages are scoped to the account defined here.
       - name: Log in to the Container registry
-        uses: docker/login-action@65b78e6e13532edd9afa3aa52ac7964289d1a9c1
+        uses: docker/login-action@v3
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      # This step uses [docker/metadata-action](https://github.com/docker/metadata-action#about) to extract tags and labels that will be applied to the specified image. The `id` "meta" allows the output of this step to be referenced in a subsequent step. The `images` value provides the base name for the tags and labels.
+
+      # This step uses docker/metadata-action to extract tags and labels that will be applied to the specified image. The id "meta" allows the output of this step to be referenced in a subsequent step. The `images` value provides the base name for the tags and labels.
       - name: Extract metadata (tags, labels) for Docker
         id: meta
-        uses: docker/metadata-action@9ec57ed1fcdbf14dcef7dfbe97b2010124a938b7
+        uses: docker/metadata-action@v5
         with:
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
-      # This step uses the `docker/build-push-action` action to build the image, based on your repository's `Dockerfile`. If the build succeeds, it pushes the image to GitHub Packages.
-      # It uses the `context` parameter to define the build's context as the set of files located in the specified path. For more information, see [Usage](https://github.com/docker/build-push-action#usage) in the README of the `docker/build-push-action` repository.
-      # It uses the `tags` and `labels` parameters to tag and label the image with the output from the "meta" step.
+
+      # This step uses the docker/build-push-action action to build the image, based on your repository's Dockerfile. If the build succeeds, it pushes the image to GitHub Packages.
       - name: Build and push Docker image
         id: push
-        uses: docker/build-push-action@f2a1d5e99d037542a71f64918e516c093c6f3fc4
+        uses: docker/build-push-action@v5
         with:
           context: .
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
-      
-      # This step generates an artifact attestation for the image, which is an unforgeable statement about where and how it was built. It increases supply chain security for people who consume the image. For more information, see [Using artifact attestations to establish provenance for builds](/actions/security-guides/using-artifact-attestations-to-establish-provenance-for-builds).
+
+      # This step generates an artifact attestation for the image, an unforgeable statement about where and how it was built, increasing supply chain security.
       - name: Generate artifact attestation
         uses: actions/attest@v4
         with:
-          subject-name: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME}}
+          subject-name: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
           subject-digest: ${{ steps.push.outputs.digest }}
           push-to-registry: true
-      
-
 ```
 
+**Stap 3:** Commit en sync de nieuwe wijzigingen.
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/4fe91376-c758-4a00-8f1f-9c3b6ad62d33" />
 
-Stap 3: Commit en synch de nieuwe changes
+**Stap 4:** Ga naar je project op github.com en klik op **Actions**. Normaal zie je hier meteen een nieuwe run verschijnen. Wacht tot het groene vinkje verschijnt.
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/075b0f31-2a62-45c4-a498-ce9b87e76429" />
 
-<img width="425" height="607" alt="image" src="https://github.com/user-attachments/assets/4fe91376-c758-4a00-8f1f-9c3b6ad62d33" />
-
-
-Stap 4: Ga naar je github.com project en klik op actions. Normaal zieje nu daar iets. Wacht tot er een groen vinkje verschijnt.
-<img width="1920" height="1030" alt="image" src="https://github.com/user-attachments/assets/075b0f31-2a62-45c4-a498-ce9b87e76429" />
-
-
-Stap 5: Ga terug naar 'Code' screen en normaal zouje nu dat er een package staat.
-
-<img width="1920" height="1033" alt="image" src="https://github.com/user-attachments/assets/9e4d6c2f-c3ae-4798-a242-b0d3bf4fcc2b" />
-
-
-
-
-
-
-
-
+**Stap 5:** Ga terug naar het scherm **Code**. Normaal zie je nu dat er een package gepubliceerd staat.
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/9e4d6c2f-c3ae-4798-a242-b0d3bf4fcc2b" />
