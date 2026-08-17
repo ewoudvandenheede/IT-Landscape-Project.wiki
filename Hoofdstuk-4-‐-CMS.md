@@ -15,5 +15,35 @@ Stap 2: Ga in de map en voeg een notepad bestand doe en geef het deze naam.
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/831119be-9d4f-43f2-8cf6-ea04c65910a4" />
 
 
+'''bash
+services:
+  db:
+    image: mysql
+    environment:
+      MYSQL_DATABASE: wordpress_db
+      MYSQL_USER: db_user
+      MYSQL_PASSWORD: db_user_pass
+      MYSQL_ROOT_PASSWORD: securepassword
+    volumes:
+db:/var/lib/mysql
+
+  wordpress:
+    image: wordpress
+    ports:
+8080:80
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: wordpress_db
+      WORDPRESS_DB_USER: db_user
+      WORDPRESS_DB_PASSWORD: db_user_pass
+    volumes:
+wordpress:/var/www/html
+
+volumes:
+  wordpress:
+  db:
+'''
+
+
 
 # Jouw cv pagina
