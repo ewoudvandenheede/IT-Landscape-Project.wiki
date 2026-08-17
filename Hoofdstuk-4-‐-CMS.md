@@ -8,4 +8,7 @@ Het wordt onder andere gebruikt door [Airstream](https://www.airstream.com/), [S
 
 # Opstart-instructies
 
+Stap 1: Maak een  map aan en ga in de map.
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/5b853972-4ae3-40b4-b135-ad4847624c2c" />
+
 # Jouw cv pagina
